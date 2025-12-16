@@ -35,7 +35,7 @@ jobs:
         run: |
           # Set up git config
           git config --global user.name 'github-actions[bot]'
-          git config --global user.email 'github-actions[bot]@users.noreply.github.com'
+          git config --global user.email 'github-actions[8545364723:AAFoC4AoA5XQNQVVrLC66p5u-kUuvzg-GO0]@users.noreply.github.com'
           NEW_COMMIT="${{ steps.get-commit.outputs.latest_commit }}"
           BRANCH_NAME="update-api-schemas-$NEW_COMMIT"
 

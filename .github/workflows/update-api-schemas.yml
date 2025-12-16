@@ -64,4 +64,4 @@ jobs:
             --base production \
             --head $BRANCH_NAME
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{8545364723:AAFoC4AoA5XQNQVVrLC66p5u-kUuvzg-GO0}}
